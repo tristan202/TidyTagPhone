@@ -1,0 +1,6 @@
+[plugininstall]
+description=TidyTag Phone: Android over Wi-Fi via TidyTag Companion
+type=wfx
+file=TidyTagPhone.wfx
+file64=TidyTagPhone.wfx64
+defaultdir=TidyTagPhone
